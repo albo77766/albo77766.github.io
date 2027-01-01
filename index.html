@@ -170,7 +170,7 @@
       <div class="step">
         <div class="step-num">Шаг 01</div>
         <h4>Заявка и бриф</h4>
-        <p>Выбираете тариф и оставляете номер телефона. Уточняем список услуг и тексты за 10 минут.</p>
+        <p>Выбираете тариф и оставляете почту. Уточняем список услуг и тексты за 10 минут.</p>
       </div>
       <div class="step">
         <div class="step-num">Шаг 02</div>
@@ -193,7 +193,7 @@
   <section id="order">
     <div class="form-wrap">
       <h2 style="font-size: 26px;">Оформить заказ</h2>
-      <p class="desc" style="margin-bottom: 24px;">Укажите тариф, номер телефона и пару слов о вашем проекте — свяжусь с вами в течение 15 минут.</p>
+      <p class="desc" style="margin-bottom: 24px;">Укажите тариф, электронную почту и пару слов о вашем проекте — отвечу на письмо в течение 15 минут.</p>
 
       <form id="orderForm">
         <div class="field">
@@ -211,8 +211,8 @@
         </div>
 
         <div class="field">
-          <label>Номер телефона (для связи в Telegram / звонка)</label>
-          <input type="tel" name="phone" id="phoneInput" required placeholder="+7 (999) 000-00-00" />
+          <label>Ваша электронная почта (для связи и отправки готового сайта)</label>
+          <input type="email" name="email" id="emailInput" required placeholder="name@example.ru" />
         </div>
 
         <div class="field">
@@ -260,7 +260,7 @@
 
       if (result.success) {
         statusBox.className = "ok";
-        statusBox.textContent = "Заявка принята! Скоро свяжусь с вами.";
+        statusBox.textContent = "Заявка принята! Скоро напишу вам на почту.";
         statusBox.style.display = "block";
         this.reset();
       } else {
@@ -278,10 +278,4 @@
 </script>
 
 </body>
-</html>
-<html>
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    </head>
-    <body>Verification: 6da8de1ee99256b0</body>
 </html>
